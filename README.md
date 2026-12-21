@@ -41,6 +41,7 @@ Live views of what the agent is doing.
 - [agent-radar](https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar) - One live line per running subagent: time, tool count and what it is doing.
 - [activity](https://github.com/mishgoldenberg/claude-mods/tree/main/plugins/activity) - A panel of running tools with their real commands and timers, and what is waiting for your approval.
 - [agent-narrator](https://github.com/OneWave-AI/claude-code-mods/tree/main/agent-narrator) - Every step of the agent in plain English, with a running time-saved counter. `model calls`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Usage, cost and context
 
